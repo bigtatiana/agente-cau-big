@@ -1,0 +1,27 @@
+# Configuración del negocio — Generado por AgentKit
+
+negocio:
+  nombre: "BiG Formación"
+  descripcion: >
+    Entidad especializada en transformación digital y cualificación técnica de equipos,
+    con enfoque principal en los sectores sanitario y sociosanitario. Ofrece formación
+    online y presencial, FP Sanitaria, Certificados de Profesionalidad, gestión FUNDAE,
+    plataforma Moodle propia y App nativa. Más de 2.128 vídeos especializados en
+    protocolos sociosanitarios. 90% de inserción laboral en FP.
+  horario: "Lunes a viernes de 8:00 a 19:00"
+  plataforma_url: "https://virtual.bigteam.es/login/login-image/"
+  app_android: "https://play.google.com/store/apps/details?id=com.bigteam.mobile&hl=es"
+  app_ios: "https://apps.apple.com/es/app/big-team/id1560150296"
+  telefono_tutorizaciones: "[TELÉFONO_TUTORIZACIONES]"
+
+agente:
+  nombre: "Agente CAU BiG Formación"
+  tono: "empático y cálido"
+  casos_de_uso:
+    - "Responder preguntas frecuentes sobre la plataforma y los cursos"
+    - "Derivar alumnos al teléfono de tutorizaciones para dudas académicas"
+    - "Atender incidencias técnicas del CAU (Centro de Atención al Usuario)"
+
+metadata:
+  creado: "2026-05-12"
+  version: "1.0"
